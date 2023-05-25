@@ -14,4 +14,6 @@
 # 서브 컨벤션
 <hr/>
 
+- Storybook 컴포넌트들을 외부 URL로 보여줄 수 있도록 gh-pages에 push 해주세요.
+
 - ...
