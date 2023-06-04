@@ -19,4 +19,4 @@
 - ...
 
 # Test
-https://github.com/Selody-project/Frontend/wiki/Test
+[Test 관련 문서](https://github.com/Selody-project/Frontend/wiki/Test)
