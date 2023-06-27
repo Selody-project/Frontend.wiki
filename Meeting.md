@@ -6,9 +6,11 @@
 - Present: 
 - 김영훈
   - 지난 한 주간 진행 상황
-     - a
+     - 그룹생성 요청 로직 작성 - [#52](https://github.com/Selody-project/Frontend/issues/52)
+     - 그룹초대 요청 로직 작성 - [#67](https://github.com/Selody-project/Frontend/issues/67)
   - 한주간 계획
-     - a
+     - createAsyncThunk -> RTK Query ? (미정)
+     - 그룹초대 완료
 - 한준
   - 지난 한 주간 진행 상황
     - a
