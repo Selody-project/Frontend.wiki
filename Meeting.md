@@ -38,6 +38,7 @@
     - N/A
   - 한주간 계획
     - N/A
+---
 
 ### Meeting 2
 | Date          | Start  | Length   |
