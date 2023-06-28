@@ -13,9 +13,11 @@
      - 그룹초대 완료
 - 한준
   - 지난 한 주간 진행 상황
-    - a
+    - 일정 후보군 CRUD - [#69](https://github.com/Selody-project/Frontend/issues/69)
   - 한주간 계획
-    - a
+    - 일정 후보군 CRUD
+    - 페이지 디자인
+
 - 구장우
   - 지난 한 주간 진행 상황
     - a
