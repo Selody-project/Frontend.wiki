@@ -53,6 +53,7 @@
   - 한주간 계획
      - 그룹초대 완료 -
      - 지수님이 피드백해주신 내용 및 버그 수정 - 
+     - 커뮤니티 초안 구현 -
 - 한준
   - 지난 한 주간 진행 상황
     - 그룹 페이지 구현 - [#76](https://github.com/Selody-project/Frontend/issues/76)
@@ -79,6 +80,7 @@
     - N/A
 - 장혜리
   - 지난 한 주간 진행 상황
-    - N/A
+    - 커뮤니티 기획 완료 - [피그마](https://www.figma.com/file/0DntdWBm9xJ6tm2XuZ024H/XeRN?type=design&node-id=131-613&mode=design&t=T1hvDWqrGGy6LmTk-0)
   - 한주간 계획
-    - N/A
+    - 커뮤니티 기획 수정
+    - 개인일정 수정 사항 검토 - [#86](https://github.com/Selody-project/Frontend/issues/86)
