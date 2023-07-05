@@ -43,16 +43,16 @@
 ### Meeting 2
 | Date          | Start  | Length   |
 |---------------|--------|----------|
-| July 4, 2023  | 10:00 AM     |        |
+| July 5, 2023  | 10:00 AM     |        |
 
 - Present: 
 - 김영훈
   - 지난 한 주간 진행 상황
-     - 그룹생성 요청 로직 작성 - [#52](https://github.com/Selody-project/Frontend/issues/52)
+     - 그룹생성-component 작성 - [#78](https://github.com/Selody-project/Frontend/issues/78)
      - 그룹초대 요청 로직 작성 - [#67](https://github.com/Selody-project/Frontend/issues/67)
   - 한주간 계획
-     - createAsyncThunk -> RTK Query ? (미정)
-     - 그룹초대 완료
+     - 그룹초대 완료 -
+     - 지수님이 피드백해주신 내용 및 버그 수정 - 
 - 한준
   - 지난 한 주간 진행 상황
     - 일정 후보군 CRUD - [#69](https://github.com/Selody-project/Frontend/issues/69)
