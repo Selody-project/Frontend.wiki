@@ -55,10 +55,12 @@
      - 지수님이 피드백해주신 내용 및 버그 수정 - 
 - 한준
   - 지난 한 주간 진행 상황
-    - 일정 후보군 CRUD - [#69](https://github.com/Selody-project/Frontend/issues/69)
+    - 그룹 페이지 구현 - [#76](https://github.com/Selody-project/Frontend/issues/76)
+    - 초대 메뉴 구현 - [#77](https://github.com/Selody-project/Frontend/issues/77)
+    - 일정 후보 추가 Modal 구현 - [#85](https://github.com/Selody-project/Frontend/issues/81)
   - 한주간 계획
-    - 일정 후보군 CRUD
-    - 페이지 디자인
+    - 캘린더 버그 수정
+    - 커뮤니티 디자인?
 
 - 구장우
   - 지난 한 주간 진행 상황
