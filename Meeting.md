@@ -93,21 +93,14 @@
 - Present: 
 - 김영훈
   - 지난 한 주간 진행 상황
-     - 그룹생성-component 작성 - [#78](https://github.com/Selody-project/Frontend/issues/78)
-     - 그룹초대 요청 로직 작성 - [#67](https://github.com/Selody-project/Frontend/issues/67)
+     - N/A
   - 한주간 계획
-     - 그룹초대 완료 -
-     - 지수님이 피드백해주신 내용 및 버그 수정 - 
-     - 커뮤니티 초안 구현 -
+     - N/A
 - 한준
   - 지난 한 주간 진행 상황
-    - 그룹 페이지 구현 - [#76](https://github.com/Selody-project/Frontend/issues/76)
-    - 초대 메뉴 구현 - [#77](https://github.com/Selody-project/Frontend/issues/77)
-    - 일정 후보 추가 Modal 구현 - [#85](https://github.com/Selody-project/Frontend/issues/81)
+    - N/A
   - 한주간 계획
-    - 마이페이지 그룹관리 탭 구현
-    - 헤더 디자인 변경
-
+    - N/A
 - 구장우
   - 지난 한 주간 진행 상황
     - N/A
