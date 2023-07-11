@@ -85,7 +85,7 @@
     - 커뮤니티 기획 수정
     - 개인일정 수정 사항 검토 - [#86](https://github.com/Selody-project/Frontend/issues/86)
 
-### Meeting 2
+### Meeting 3
 | Date          | Start  | Length   |
 |---------------|--------|----------|
 | July 12, 2023  | 10:00 AM     |        |
@@ -125,7 +125,6 @@
     - N/A
 - 장혜리
   - 지난 한 주간 진행 상황
-    - 커뮤니티 기획 완료 - [피그마](https://www.figma.com/file/0DntdWBm9xJ6tm2XuZ024H/XeRN?type=design&node-id=131-613&mode=design&t=T1hvDWqrGGy6LmTk-0)
+    - N/A
   - 한주간 계획
-    - 커뮤니티 기획 수정
-    - 개인일정 수정 사항 검토 - [#86](https://github.com/Selody-project/Frontend/issues/86)
+    - N/A
