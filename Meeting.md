@@ -98,9 +98,11 @@
      - N/A
 - 한준
   - 지난 한 주간 진행 상황
-    - N/A
+    - 마이페이지 그룹관리 탭 구현 [#55](https://github.com/Selody-project/Frontend/issues/55)
+    - 헤더 디자인 변경 [#87](https://github.com/Selody-project/Frontend/issues/87)
   - 한주간 계획
-    - N/A
+    - Feed Component [#93](https://github.com/Selody-project/Frontend/issues/93)
+    - Post, PostList Component(먼저 더미데이터로 구현하기) [#94](https://github.com/Selody-project/Frontend/issues/94)
 - 구장우
   - 지난 한 주간 진행 상황
     - N/A
